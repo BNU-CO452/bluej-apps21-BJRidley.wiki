@@ -90,8 +90,7 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. **Limitation** - With pre-setting names and ID numbers, to my understanding this is only useful for setting up one student. The same goes for the 'automation' in setting up the modules. Even if you created separate student objects, it implies they would all be doing the same modules.
+2. **Feature** - Being able add a feature to import and export information from a spreadsheet or database would make the functionality of the application a lot more appealing as it could possibly speed up the processing of multiple students at once.
+3. **Feature** - Similar to above, but also having the app linked to external systems such as black board in order to be able to get test results and such from there.
+4. **Feature/Improvement** - Linking to above, more features could be added such as adding the ability to total up and average tests scores for a particular module, similar to how it currently works for 4 modules, in order to then store the averaged/actual value of the module to set the value rather than having to do so manually.
