@@ -48,10 +48,9 @@ Test your app by:-
 10. Add the two products to the stock list
 11. Print the details of the stock list
 
-*to be replaced by the student*
+
 ![Product Tests](https://github.com/BNU-CO452/bluej-apps21-BJRidley/blob/master/app213-products/tests/Tests01%20screenshot.png)
 
-*this image should be replaced by a screen shot taken by the student*
 
 ### Stage 2: Testing StockDemo
 Test stage 2 of your app by:-
