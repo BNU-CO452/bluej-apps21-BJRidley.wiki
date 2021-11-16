@@ -67,15 +67,11 @@ Test stage 2 of your app by:-
 <em>To be added by the student</em>
 
 [A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-BJRidley/blob/master/app213-products/tests/test01.txt)     
-[A Link to the Terminal Window Printout of Tests Stage 2]()        
+[A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-BJRidley/blob/master/app213-products/tests/test02.txt)        
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
-
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. **Feature/Improvement** - Like most of these apps, being linked to some form of database or spreadsheet that holds the product IDs, names and stock levels so they can automatically be called into the array would be better for a real world case scenario. Having the program them re-write these back to the linked document/database would be a great asset for a shop/company.
+2. **Feature/Improvement/Limitation** - More a limitation because I wasn't able to finish the programme, but having the ability to take items out of the array list when the stock is zero would be a good idea as this would have it so when a customer searched for an item (unfortunately another feature I was not able to implement) an item that is no longer in stock, it doesn't disappoint them when it appears in the list. From personal experience, I find frustration when shops have games listed online, but they don't have any in stock for long periods of time. having the item be taken off the list and then re-added once more are back in stock would be a good feature to have.
+3. **Improvement** - Although this was likely the intended  outcome in the brief, but having all of the items that are low in stock in a list together would be beneficial as it make it clearer on what needs restocking. Although I managed to get a check to work for when stock is low, it did this and output the message with the stock level after each sale of an item. This still does the job, but I could not get these items/messages to be pulled together and then printed after the final stock notification.
