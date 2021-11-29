@@ -81,13 +81,13 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 |:---:|-----|------|------|------|------|
 | 01 | Print products | "print" | 10 Products printed | 10 items from the already created stock list displaced| These items were taken from the StockDemo  |
 | 02 | Quit App | "quit" | Application ends | Application stopped running | Application stopped as intended |
-| 03 | Add Product | "add", new ID and name | Product added | A new product was added to the list | |
+| 03 | Add Product | "add", new ID and name | Product added | A new product was added to the list | New product was added to the list using an ID and name |
 | 04 | Add Product | "add", existing ID | Error Message | added a product anyway | I was not able to create a way to stop an items with the same ID being created |
 | 05 | Remove Product | "remove", existing ID | Product Removed | Item was removed | Item was taken off the list as intended|
 | 06 | Remove Product | "remove", non-existing ID | Error Message | program crashed | I was not able to implement a feature that gave an error message and as a result, the program crashes when trying to remove an item that's not there |
-| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 |  | |
-| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |  | |
-| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |  | |
+| 07 | Buy Product | "buy", id = 101, amount = 4 | Stock increased by 4 | Stock of stock increased by 4 | The item with the ID of 101 had its stock increased by the number entered |
+| 08 | Sell Product | "sell", id = 101, amount = 2 | Stock decreased by 2 | Stock of stock decreased by 2 | The item with the ID of 101 had its stock decreased by 2 leaving 2 left in stock when printing again |
+| 09 | Search Products | "search id", ID = "xxx" | Products that match "xxx" | Item returned when searching for a particular ID | I couldn't get the search function to work when looking for a specific phrase so tried, and succeeded to at least have it be searched via ID which also returns the name of the product|
 | 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |  | |
 | 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
 
