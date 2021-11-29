@@ -79,12 +79,12 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Print products | "print" | 10 Products printed |  | |
-| 02 | Quit App | "quit" | Application ends |  | |
-| 03 | Add Product | "add", new ID and name | Product added |  | |
-| 04 | Add Product | "add", existing ID | Error Message |  | |
-| 05 | Remove Product | "remove", existing ID | Product Removed |  | |
-| 06 | Remove Product | "remove", non-existing ID | Error Message |  | |
+| 01 | Print products | "print" | 10 Products printed | 10 items from the already created stock list displaced| These items were taken from the StockDemo  |
+| 02 | Quit App | "quit" | Application ends | Application stopped running | Application stopped as intended |
+| 03 | Add Product | "add", new ID and name | Product added | A new product was added to the list | |
+| 04 | Add Product | "add", existing ID | Error Message | added a product anyway | I was not able to create a way to stop an items with the same ID being created |
+| 05 | Remove Product | "remove", existing ID | Product Removed | Item was removed | Item was taken off the list as intended|
+| 06 | Remove Product | "remove", non-existing ID | Error Message | program crashed | I was not able to implement a feature that gave an error message and as a result, the program crashes when trying to remove an item that's not there |
 | 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 |  | |
 | 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |  | |
 | 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |  | |
