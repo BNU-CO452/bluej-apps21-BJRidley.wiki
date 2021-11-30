@@ -88,7 +88,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 07 | Buy Product | "buy", id = 110, amount = 4 | Stock increased by 4 | Stock of stock increased by 4 | The item with the ID of 101 had its stock increased by the number entered |
 | 08 | Sell Product | "sell", id = 110, amount = 2 | Stock decreased by 2 | Stock of stock decreased by 2 | The item with the ID of 101 had its stock decreased by 2 leaving 2 left in stock when printing again |
 | 09 | Search Products | "search id", ID = "xxx" | Products that match "xxx" | Item returned when searching for a particular ID | I couldn't get the search function to work when looking for a specific phrase so tried, and succeeded to at least have it be searched via ID which also returns the name of the product|
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | N/A | I could not get this to work as intended/requested and ran out of time. However, the work I did in the previous applicate where you get a message saying the stock is after the 'sale' of an item drops the stock level below a threshold is still functions here |
+| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | N/A | I could not get this to work as intended/requested and ran out of time. However, the work I did in the previous application where you get a message saying the stock is after the 'sale' of an item drops the stock level below a threshold is still functions here |
 | 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | N/A | I could not get this to work and ran out of time |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
