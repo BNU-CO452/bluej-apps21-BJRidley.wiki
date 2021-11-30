@@ -95,4 +95,4 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *Imagine that Amazon were considering switching to use your java application, name the most important features that you would need to add in order for it to be useable to Amazon*
 1. **Feature/Improvement -** A more robust search function in order to account for spelling mistakes
 2. **Limitation -** There is currently no real algorithm that would suggest items that may be similar/relevant
-3. **Feature -** Prices of the items should be added. How much Amazon buys them for from suppliers and what they sell the items for. Perhaps then stating what the profit was they sell out.
+3. **Feature -** Prices of the items should be added. How much Amazon buys them for from suppliers and what they sell the items for. Perhaps then stating what the profit was when they sell out.
