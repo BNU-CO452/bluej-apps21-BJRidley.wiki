@@ -59,7 +59,7 @@ You may want to use the **StockDemo** class to add more products to the stock to
 
 ## Program Design
 ### UML: Use Case Diagram
-![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
+![UML: Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-BJRidley/blob/master/app214-stock/tests/UML%20Use%20Case%20Diagram.png)
 
 ### UML: Class Diagram (10 marks)
 
@@ -70,7 +70,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must replace this UML diagram with their own class diagram!*
 
-![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Class%20Diagram1.jpg)   
+![UML: Class Diagram](https://github.com/BNU-CO452/bluej-apps21-BJRidley/blob/master/app214-stock/tests/UML%20Class%20Diagram.png)   
 ## Testing
 
 ### Black Box Testing (10 marks)
